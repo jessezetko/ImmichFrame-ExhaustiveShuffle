@@ -5,8 +5,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <OpenApiReference Include="OpenAPIs\immich-openapi-specs.json" CodeGenerator="NSwagCSharp" Namespace="ImmichFrame.Core.Api" ClassName="ImmichApi" Options="/GenerateOptionalPropertiesAsNullable:true">
-      <SourceUri>https://raw.githubusercontent.com/immich-app/immich/v3.2.0/open-api/immich-openapi-specs.json</SourceUri>
+    <OpenApiReference Include="OpenAPIs\immich-openapi-specs.json" CodeGenerator="NSwagCSharp" Namespace="ImmichFrame.Core.Api" ClassName="ImmichApi" Options="/GenerateOptionalPropertiesAsNullable:true /ExcludedOperationIds:uploadSidecar">
+      <SourceUri>https://raw.githubusercontent.com/immich-app/immich/v4.0.0/open-api/immich-openapi-specs.json</SourceUri>
     </OpenApiReference>
   </ItemGroup>
 
