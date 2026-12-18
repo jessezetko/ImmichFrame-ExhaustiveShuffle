@@ -849,21 +849,11 @@ public class AccountSearchPoolTests
 
     private static SearchResponseDto SearchPageOf(List<AssetResponseDto> assets, string? nextCursor = null) => new()
     {
-        Albums = new SearchAlbumResponseDto
-        {
-            Count = 0,
-            Total = 0,
-            Items = new List<AlbumResponseDto>(),
-            Facets = new List<SearchFacetResponseDto>()
-        },
         Assets = new SearchAssetResponseDto
         {
             Count = assets.Count,
-            Total = assets.Count,
             Items = assets,
-            Facets = new List<SearchFacetResponseDto>(),
-            NextCursor = nextCursor,
-            NextPage = null
+            NextCursor = nextCursor
         }
     };
 

@@ -57,7 +57,7 @@ public class ExhaustiveChainTests
         var memories = Enumerable.Range(0, 2).Select(m => new MemoryResponseDto
         {
             Id = FixtureHelpers.GuidFor($"memory_{m}"),
-            Data = new OnThisDayDto { Year = DateTime.Now.Year - 1 - m },
+            Data = new MemoryDataDto { Year = DateTime.Now.Year - 1 - m },
             Assets = Enumerable.Range(0, MemorySize / 2).Select(i => new AssetResponseDto
             {
                 Id = FixtureHelpers.GuidFor($"memory_{m}_{i}"),

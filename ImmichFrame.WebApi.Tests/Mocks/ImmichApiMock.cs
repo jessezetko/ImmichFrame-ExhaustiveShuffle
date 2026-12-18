@@ -23,7 +23,8 @@ namespace ImmichFrame.WebApi.Tests.Mocks
             this Mock<HttpMessageHandler> handler,
             long major = ImmichServerVersionChecker.MinimumSupportedMajorVersion,
             long minor = ImmichServerVersionChecker.MinimumSupportedMinorVersion,
-            long patch = ImmichServerVersionChecker.MinimumSupportedPatchVersion)
+            long patch = ImmichServerVersionChecker.MinimumSupportedPatchVersion,
+            long featureLevel = 0)
         {
             handler.Protected()
                 .Setup<Task<HttpResponseMessage>>(
@@ -35,7 +36,7 @@ namespace ImmichFrame.WebApi.Tests.Mocks
                 {
                     StatusCode = HttpStatusCode.OK,
                     Content = new StringContent(
-                        $"{{\"major\":{major},\"minor\":{minor},\"patch\":{patch},\"prerelease\":null}}")
+                        $"{{\"major\":{major},\"minor\":{minor},\"patch\":{patch},\"prerelease\":null,\"featureLevel\":{featureLevel}}}")
                 });
 
             return handler;
